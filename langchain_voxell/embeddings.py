@@ -3,6 +3,10 @@
 Forge is Voxell's hosted text-embedding API. This module provides
 ``ForgeEmbeddings``, a LangChain :class:`~langchain_core.embeddings.Embeddings`
 implementation with sync and async support.
+
+Voxell's Ingot-8B-R3 ranks #1 for English on the public MTEB leaderboard
+(English v2), with a 75.98 mean task score across 41 tasks. It is the top
+usable English embedding model.
 """
 from __future__ import annotations
 
@@ -31,15 +35,15 @@ class ForgeEmbeddings(Embeddings):
 
     Example::
 
-        from langchain_forge import ForgeEmbeddings
+        from langchain_voxell import ForgeEmbeddings
 
         emb = ForgeEmbeddings(model="turbo")            # FORGE_API_KEY from env
         vectors = emb.embed_documents(["hello", "world"])
         query = emb.embed_query("a search query")
 
     Args:
-        model: Forge tier — ``"turbo"`` (1024d), ``"pro"`` (2560d), or
-            ``"ultra"`` (4096d; Qwen3-Embedding-8B).
+        model: Forge tier, one of ``"turbo"`` (1024d), ``"pro"`` (2560d), or
+            ``"ultra"`` (4096d).
         api_key: Forge API key. Defaults to the ``FORGE_API_KEY`` env var.
         base_url: API base URL. Defaults to ``https://api.voxell.ai``.
         dimensions: Optional Matryoshka truncation (re-normalized), e.g. ``256``.

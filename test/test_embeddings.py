@@ -1,4 +1,4 @@
-"""Tests for langchain-forge.
+"""Tests for langchain-voxell.
 
 Shape tests run with no network. Live tests run only when FORGE_API_KEY is set
 (against api.voxell.ai). Run: python -m unittest discover -s test
@@ -44,7 +44,7 @@ class ShapeTests(unittest.TestCase):
         self.assertEqual(e.embed_documents([]), [])
 
 
-@unittest.skipUnless(LIVE, "FORGE_API_KEY not set — skipping live tests")
+@unittest.skipUnless(LIVE, "FORGE_API_KEY not set, skipping live tests")
 class LiveTests(unittest.TestCase):
     def test_embed_documents_dims_per_tier(self):
         for tier, dim in DIMS.items():
@@ -65,7 +65,7 @@ class LiveTests(unittest.TestCase):
         self.assertEqual(len(v), 256)
 
 
-@unittest.skipUnless(LIVE, "FORGE_API_KEY not set — skipping live tests")
+@unittest.skipUnless(LIVE, "FORGE_API_KEY not set, skipping live tests")
 class LiveAsyncTests(unittest.IsolatedAsyncioTestCase):
     async def test_aembed_documents(self):
         e = ForgeEmbeddings(model="pro")
