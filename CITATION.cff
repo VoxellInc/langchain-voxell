@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "langchain-voxell: LangChain Embeddings Integration for Voxell Forge"
+message: "If you use langchain-voxell in Python RAG or LangGraph pipelines, please cite it using this metadata."
+type: software
+version: "0.1.1"
+date-released: "2026-12-06"
+license: MIT
+url: "https://voxell.ai/forge/"
+repository-code: "https://github.com/VoxellInc/langchain-voxell"
+authors:
+  - family-names: "Corners"
+    given-names: "Jonathan"
+    affiliation: "Voxell, Inc."
+  - name: "Voxell, Inc."
+    website: "https://voxell.ai"
+keywords:
+  - "LangChain"
+  - "LangGraph"
+  - "Python"
+  - "Embeddings"
+  - "Matryoshka Representation Learning"
+  - "Model Context Protocol"
+  - "Voxell Forge"
