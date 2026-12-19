@@ -5,7 +5,7 @@ on:
     types: [published]
 
 permissions:
-  id-token: write   # trusted publishing (OIDC) — no token needed
+  id-token: write   # trusted publishing (OIDC) - no token needed
   contents: read
 
 jobs:

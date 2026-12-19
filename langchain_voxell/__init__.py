@@ -3,4 +3,4 @@
 from langchain_voxell.embeddings import ForgeEmbeddings, ForgeError
 
 __all__ = ["ForgeEmbeddings", "ForgeError"]
-__version__ = "0.1.1"
+__version__ = "0.1.2"

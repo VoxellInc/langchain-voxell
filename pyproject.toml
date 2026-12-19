@@ -4,13 +4,13 @@ build-backend = "hatchling.build"
 
 [project]
 name = "langchain-voxell"
-version = "0.1.1"
-description = "LangChain embeddings for Forge, Voxell's hosted text-embedding API (turbo, pro, ultra tiers). Voxell's Ingot-8B-R3 ranks #1 for English on the public MTEB leaderboard."
+version = "0.1.2"
+description = "LangChain embeddings for Forge, Voxell's hosted text-embedding, neural reranking, and Streamable HTTP MCP platform (turbo and pro Matryoshka tiers)."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
 authors = [{ name = "Voxell, Inc." }]
-keywords = ["langchain", "embeddings", "forge", "voxell", "rag", "semantic-search", "mteb"]
+keywords = ["langchain", "embeddings", "forge", "voxell", "mcp", "rag", "semantic-search", "matryoshka", "mteb"]
 classifiers = [
   "Programming Language :: Python :: 3",
   "License :: OSI Approved :: MIT License",
@@ -22,7 +22,11 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://voxell.ai/forge"
+Homepage = "https://voxell.ai/"
+Documentation = "https://voxell.ai/docs/"
+"Live MCP Demo" = "https://voxell.ai/mcp/#mcp-live-demo"
+"Benchmarks & Receipts" = "https://voxell.ai/retrieval/"
+"Public Docs Auditor" = "https://voxell.ai/audit/"
 Repository = "https://github.com/VoxellInc/langchain-voxell"
 Issues = "https://github.com/VoxellInc/langchain-voxell/issues"
 
